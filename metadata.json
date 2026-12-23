@@ -1,0 +1,6 @@
+{
+  "name": "KoshPOS",
+  "description": "Smart Inventory, Multi-Branch Operations & Retail POS Mobile Prototype for Jewellery, Clothing, Electronics, General Retail, Wholesale and Distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
